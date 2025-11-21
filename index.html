@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Haunted Night — Halloween</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- BLOODY DRIP TOP (SVG) -->
+    <div class="drip-top" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+        <path d="M0,40 C80,10 120,80 240,60 C360,40 420,0 520,30 C620,60 720,30 840,50 C960,70 1040,10 1200,40 L1200,0 L0,0 Z" />
+      </svg>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="pumpkin">🎃</span>
+          <h1>Haunted Night</h1>
+        </div>
+        <nav class="nav">
+          <a href="#about">О проекте</a>
+          <a href="#legends">Легенды</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#tickets">Билеты</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Главный экран">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h2 class="hero-title">Войдите в ночь страха</h2>
+        <p class="hero-sub">Тёмные леса, забытые кладбища и шёпот за каждым углом — испытайте самый жуткий Halloween.</p>
+        <div class="hero-cta">
+          <button id="bookBtn" class="btn primary">Бронировать ужасы</button>
+          <button id="moreBtn" class="btn ghost">Узнать легенду</button>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">Дата: <strong>31 Октября</strong></div>
+          <div class="meta-item">Локация: <strong>Old Mill</strong></div>
+        </div>
+      </div>
+
+      <!-- floating bats (decor) -->
+      <div class="bats" aria-hidden="true">
+        <div class="bat b1"></div>
+        <div class="bat b2"></div>
+        <div class="bat b3"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT / CONTENT -->
+    <section class="container section" id="about">
+      <div class="grid two">
+        <div class="card about-card">
+          <h3>О проекте</h3>
+          <p>Haunted Night — это интерактивный аттракцион, коллекция легенд и фотозона в тёмном готическом стиле. Мы собрали самые пугающие истории, чтобы вы испытали настоящий адреналин.</p>
+          <ul class="features">
+            <li>Интерактивные комнаты</li>
+            <li>Актёры в образах</li>
+            <li>Ночная фотогалерея</li>
+            <li>Подарочные билеты</li>
+          </ul>
+        </div>
+
+        <div class="card legend-card">
+          <h3 id="legends">Легенды и истории</h3>
+          <div class="legend-list">
+            <article>
+              <h4>Призрак мельника</h4>
+              <p>Старый мельник, чья мельница сгорела при загадочных обстоятельствах, бродит по берегам реки и зовёт путников...</p>
+            </article>
+            <article>
+              <h4>Кукла из подвала</h4>
+              <p>Детская игрушка, найденная в подвале усадьбы, шепчет ночью и меняет положение, пока ни один глаз не видит...</p>
+            </article>
+            <article>
+              <h4>Тыквенный мальчик</h4>
+              <p>Место, где каждая тыква — не просто декор, а дверь в чужой мир. Осторожно — заглядывая внутрь, можно потерять себя.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY/SLIDER -->
+    <section class="section section-dark" id="gallery" aria-label="Галерея">
+      <div class="container">
+        <h3 class="section-title">Галерея</h3>
+        <div class="slider" id="slider">
+          <button class="slide-btn prev" aria-label="Предыдущий">‹</button>
+          <div class="slides">
+            <!-- images from source.unsplash.com (query-based) -->
+            <div class="slide"><img src="https://source.unsplash.com/1200x800/?halloween,pumpkin" alt="Тыква" loading="lazy"></div>
+            <div class="slide"><img src="https://source.unsplash.com/1200x800/?haunted,house" alt="Заброшенный дом" loading="lazy"></div>
+            <div class="slide"><img src="https://source.unsplash.com/1200x800/?scary,forest" alt="Тёмный лес" loading="lazy"></div>
+            <div class="slide"><img src="https://source.unsplash.com/1200x800/?creepy,doll" alt="Страшная кукла" loading="lazy"></div>
+            <div class="slide"><img src="https://source.unsplash.com/1200x800/?ghost,shadow" alt="Тень-призрак" loading="lazy"></div>
+          </div>
+          <button class="slide-btn next" aria-label="Следующий">›</button>
+        </div>
+
+        <div class="thumbs" id="thumbs" aria-hidden="false">
+          <!-- thumbnails — same queries for quick navigation -->
+          <button class="thumb"><img src="https://source.unsplash.com/200x133/?halloween,pumpkin" alt=""></button>
+          <button class="thumb"><img src="https://source.unsplash.com/200x133/?haunted,house" alt=""></button>
+          <button class="thumb"><img src="https://source.unsplash.com/200x133/?scary,forest" alt=""></button>
+          <button class="thumb"><img src="https://source.unsplash.com/200x133/?creepy,doll" alt=""></button>
+          <button class="thumb"><img src="https://source.unsplash.com/200x133/?ghost,shadow" alt=""></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKETS -->
+    <section class="container section" id="tickets">
+      <div class="card ticket-card">
+        <h3>Билеты</h3>
+        <p>Ограниченное число мест! Выбери свой уровень ужаса:</p>
+        <div class="ticket-grid">
+          <div class="ticket">
+            <h4>Light</h4>
+            <p>Мягкие пугающие сцены — для новичков</p>
+            <div class="price">500 ₽</div>
+            <button class="btn small" onclick="alert('Билет Light: забронирован (демо)')">Купить</button>
+          </div>
+          <div class="ticket dark">
+            <h4>Hard</h4>
+            <p>Интенсивный опыт с актёрами</p>
+            <div class="price">1200 ₽</div>
+            <button class="btn small primary" onclick="alert('Билет Hard: забронирован (демо)')">Купить</button>
+          </div>
+          <div class="ticket vip">
+            <h4>VIP</h4>
+            <p>Персональный маршрут и фотосессия</p>
+            <div class="price">2500 ₽</div>
+            <button class="btn small" onclick="alert('Билет VIP: забронирован (демо)')">Купить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer section-dark">
+      <div class="container">
+        <div class="footer-grid">
+          <div>© 2025 Haunted Night</div>
+          <div>Follow: <a href="#" aria-label="instagram">Instagram</a> · <a href="#" aria-label="vk">VK</a></div>
+          <div>Контакты: <a href="mailto:info@example.com">info@example.com</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BLOODY BOTTOM -->
+    <div class="drip-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+        <path d="M0,40 C80,10 120,80 240,60 C360,40 420,0 520,30 C620,60 720,30 840,50 C960,70 1040,10 1200,40 L1200,80 L0,80 Z" />
+      </svg>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
